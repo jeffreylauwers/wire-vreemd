@@ -6,7 +6,7 @@
         "font-family": {
           "default": {
             "$type": "fontFamilies",
-            "$value": "IBM Plex Sans, sans-serif"
+            "$value": "Comic Sans MS, sans-serif"
           },
           "monospace": {
             "$type": "fontFamilies",
@@ -92,7 +92,7 @@
         "default": {
           "bg-document": {
             "$type": "color",
-            "$value": "#FCFCFC"
+            "$value": "#FFFFFF"
           },
           "bg-subtle": {
             "$type": "color",
