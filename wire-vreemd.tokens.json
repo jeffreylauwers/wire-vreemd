@@ -2571,7 +2571,7 @@
         },
         "font-family": {
           "$type": "fontFamilies",
-          "$value": "{basis.text.font-family.default}"
+          "$value": "Eater, serif"
         },
         "font-weight": {
           "$type": "fontWeights",
