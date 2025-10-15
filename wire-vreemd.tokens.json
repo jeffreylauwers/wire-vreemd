@@ -6,7 +6,7 @@
         "font-family": {
           "default": {
             "$type": "fontFamilies",
-            "$value": "IBM Plex Sans, sans-serif"
+            "$value": "Noto Serif, serif"
           },
           "monospace": {
             "$type": "fontFamilies",
@@ -550,7 +550,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "#001B3C"
+            "$value": "{basis.color.accent-1.color-document}"
           }
         },
         "negative": {
@@ -608,7 +608,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "#410000"
+            "$value": "{basis.color.accent-1.color-document}"
           }
         },
         "positive": {
@@ -666,7 +666,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "#00210C"
+            "$value": "{basis.color.accent-1.color-document}"
           }
         },
         "warning": {
@@ -724,7 +724,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "#27190A"
+            "$value": "{basis.color.accent-1.color-document}"
           }
         },
         "highlight": {
@@ -782,7 +782,7 @@
           },
           "color-document": {
             "$type": "color",
-            "$value": "#201B0C"
+            "$value": "{basis.color.accent-1.color-document}"
           }
         },
         "selected": {
